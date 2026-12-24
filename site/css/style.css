@@ -668,3 +668,6 @@ html,body{overflow-x:clip}
 /* stage3: form control/link taps */
 .msg-form select{min-height:24px}
 .msg-form .form-privacy a{min-height:24px;display:inline-flex;align-items:center}
+
+/* stage3: RTL LTR isolation */
+a[href^="mailto:"],a[href^="tel:"],bdi[dir="ltr"]{unicode-bidi:isolate}
