@@ -1,0 +1,23 @@
+# Bondforma
+
+> Matériaux auxiliaires électroniques découpés sur mesure : filets anti-poussière, membranes acoustiques et respirantes imperméables, rubans, tissus conducteurs et feuilles métalliques. Les spécifications détaillées sont en cours de confirmation.
+
+## Site Info
+- Name: Bondforma
+- Website: https://diecut-materials.github.io/fr/
+- Phone: +86 189 2937 9375
+- Email: 348268517@qq.com
+
+## Sections
+- [Accueil](https://diecut-materials.github.io/fr/)
+- [Produits](https://diecut-materials.github.io/fr/products.html): Bondforma transforme des matières premières achetées en pièces découpées selon vos spécifications. Notre gamme couvre huit catégories de matériaux, de la grille anti-poussière et des membranes aux adhésifs, mousses, tissu conducteur, feuille de cuivre et feuille d'aluminium.
+- [Applications](https://diecut-materials.github.io/fr/solutions.html)
+- [À propos](https://diecut-materials.github.io/fr/about.html)
+- [Contact](https://diecut-materials.github.io/fr/contact.html)
+- [Politique de confidentialité](https://diecut-materials.github.io/fr/privacy.html)
+
+## Contact
+- Phone: +86 189 2937 9375
+- Email: 348268517@qq.com
+
+<!-- This file follows the llms.txt spec (llmstxt.org) — an AI-readable site overview. -->

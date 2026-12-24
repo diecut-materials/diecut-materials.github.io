@@ -1,0 +1,23 @@
+# Bondforma
+
+> Individuell gestanzte elektronische Hilfsmaterialien: Staubschutznetze, wasserdichte Akustik- und Atmungsmembranen, Klebebänder, leitfähige Gewebe und Metallfolien. Die technischen Details werden noch bestätigt.
+
+## Site Info
+- Name: Bondforma
+- Website: https://diecut-materials.github.io/de/
+- Phone: +86 189 2937 9375
+- Email: 348268517@qq.com
+
+## Sections
+- [Startseite](https://diecut-materials.github.io/de/)
+- [Produkte](https://diecut-materials.github.io/de/products.html): Bondforma verarbeitet eingekaufte Rohmaterialien zu Stanzteilen nach Ihren Vorgaben. Unser Sortiment umfasst acht Materialkategorien – von Staubschutzgewebe und Membranen bis zu Klebebändern, Schaumstoffen, leitfähigem Gewebe, Kupferfolie und Aluminiumfolie.
+- [Einsatzbereiche](https://diecut-materials.github.io/de/solutions.html)
+- [Über uns](https://diecut-materials.github.io/de/about.html)
+- [Kontakt](https://diecut-materials.github.io/de/contact.html)
+- [Datenschutzerklärung](https://diecut-materials.github.io/de/privacy.html)
+
+## Contact
+- Phone: +86 189 2937 9375
+- Email: 348268517@qq.com
+
+<!-- This file follows the llms.txt spec (llmstxt.org) — an AI-readable site overview. -->

@@ -1,0 +1,23 @@
+# Bondforma
+
+> カスタム打ち抜きの電子部品用補助材料：防塵メッシュ、防水音響・通気メンブレン、テープ、導電布、金属箔。詳細仕様は確認中です。
+
+## Site Info
+- Name: Bondforma
+- Website: https://diecut-materials.github.io/ja/
+- Phone: +86 189 2937 9375
+- Email: 348268517@qq.com
+
+## Sections
+- [ホーム](https://diecut-materials.github.io/ja/)
+- [製品](https://diecut-materials.github.io/ja/products.html): Bondformaは購入した原材料を、お客様の仕様に合わせて打ち抜き品に加工します。防塵メッシュや各種膜から、テープ、発泡材、導電布、銅箔、アルミ箔まで、8つの材料カテゴリーを取り扱っています。
+- [用途](https://diecut-materials.github.io/ja/solutions.html)
+- [会社概要](https://diecut-materials.github.io/ja/about.html)
+- [お問い合わせ](https://diecut-materials.github.io/ja/contact.html)
+- [プライバシーポリシー](https://diecut-materials.github.io/ja/privacy.html)
+
+## Contact
+- Phone: +86 189 2937 9375
+- Email: 348268517@qq.com
+
+<!-- This file follows the llms.txt spec (llmstxt.org) — an AI-readable site overview. -->

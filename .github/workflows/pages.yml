@@ -1,0 +1,54 @@
+name: Deploy static site to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+# Least privilege: the workflow only reads the repository and deploys Pages.
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7.0.1
+
+      # Fail closed if the committed artifact is obviously not the reviewed
+      # static site (empty tree, custom domain file, or legacy verification files).
+      - name: Pre-publish guard
+        shell: bash
+        run: |
+          set -euo pipefail
+          test ! -e CNAME || { echo "CNAME must not exist at the repository root"; exit 1; }
+          test -f site/index.html || { echo "site/index.html is missing"; exit 1; }
+          test -f site/404.html || { echo "site/404.html is missing"; exit 1; }
+          test -f site/.nojekyll || { echo "site/.nojekyll is missing"; exit 1; }
+          test ! -e site/CNAME || { echo "site/CNAME must not be present"; exit 1; }
+          test ! -e site/BingSiteAuth.xml || { echo "legacy BingSiteAuth.xml must not be published"; exit 1; }
+          if find site -maxdepth 1 -type f -name '*.txt' -printf '%f\n' | grep -Eq '^[0-9a-f]{32}\.txt$'; then
+            echo "legacy 32-hex IndexNow verification file must not be published"
+            exit 1
+          fi
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v5.0.1
+        with:
+          path: site
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5.0.1

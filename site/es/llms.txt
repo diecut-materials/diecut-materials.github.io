@@ -1,0 +1,23 @@
+# Bondforma
+
+> Materiales auxiliares electrónicos troquelados a medida: mallas antipolvo, membranas acústicas y transpirables impermeables, cintas, tejidos conductores y láminas metálicas. Las especificaciones detalladas están pendientes de confirmación.
+
+## Site Info
+- Name: Bondforma
+- Website: https://diecut-materials.github.io/es/
+- Phone: +86 189 2937 9375
+- Email: 348268517@qq.com
+
+## Sections
+- [Inicio](https://diecut-materials.github.io/es/)
+- [Productos](https://diecut-materials.github.io/es/products.html): Bondforma transforma materias primas compradas en piezas troqueladas según sus especificaciones. Nuestra gama abarca ocho categorías de materiales, desde malla antipolvo y membranas hasta cintas, espumas, tela conductiva, lámina de cobre y lámina de aluminio.
+- [Aplicaciones](https://diecut-materials.github.io/es/solutions.html)
+- [Sobre nosotros](https://diecut-materials.github.io/es/about.html)
+- [Contacto](https://diecut-materials.github.io/es/contact.html)
+- [Política de privacidad](https://diecut-materials.github.io/es/privacy.html)
+
+## Contact
+- Phone: +86 189 2937 9375
+- Email: 348268517@qq.com
+
+<!-- This file follows the llms.txt spec (llmstxt.org) — an AI-readable site overview. -->

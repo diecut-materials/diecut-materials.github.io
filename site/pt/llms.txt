@@ -1,0 +1,23 @@
+# Bondforma
+
+> Materiais auxiliares eletrônicos cortados sob medida: malhas à prova de poeira, membranas acústicas e respiráveis impermeáveis, fitas, tecidos condutivos e folhas metálicas. As especificações detalhadas estão em confirmação.
+
+## Site Info
+- Name: Bondforma
+- Website: https://diecut-materials.github.io/pt/
+- Phone: +86 189 2937 9375
+- Email: 348268517@qq.com
+
+## Sections
+- [Início](https://diecut-materials.github.io/pt/)
+- [Produtos](https://diecut-materials.github.io/pt/products.html): A Bondforma transforma matérias-primas compradas em peças cortadas em matriz conforme suas especificações. Nossa linha abrange oito categorias de materiais, de tela antipoeira e membranas a fitas, espumas, tecido condutivo, folha de cobre e folha de alumínio.
+- [Aplicações](https://diecut-materials.github.io/pt/solutions.html)
+- [Sobre nós](https://diecut-materials.github.io/pt/about.html)
+- [Contato](https://diecut-materials.github.io/pt/contact.html)
+- [Política de privacidade](https://diecut-materials.github.io/pt/privacy.html)
+
+## Contact
+- Phone: +86 189 2937 9375
+- Email: 348268517@qq.com
+
+<!-- This file follows the llms.txt spec (llmstxt.org) — an AI-readable site overview. -->

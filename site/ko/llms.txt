@@ -1,0 +1,23 @@
+# Bondforma
+
+> 맞춤형 다이컷 전자 부자재: 방진 메시, 방수 음향·통기성 멤브레인, 테이프, 전도성 직물, 금속박. 상세 사양은 확인 중입니다.
+
+## Site Info
+- Name: Bondforma
+- Website: https://diecut-materials.github.io/ko/
+- Phone: +86 189 2937 9375
+- Email: 348268517@qq.com
+
+## Sections
+- [홈](https://diecut-materials.github.io/ko/)
+- [제품](https://diecut-materials.github.io/ko/products.html): Bondforma는 구매한 원자재를 고객의 사양에 맞춰 타발 부품으로 가공합니다. 방진 메시와 각종 막부터 테이프, 발포재, 전도성 원단, 구리박, 알루미늄박까지 8개 소재 카테고리를 취급합니다.
+- [적용 분야](https://diecut-materials.github.io/ko/solutions.html)
+- [회사 소개](https://diecut-materials.github.io/ko/about.html)
+- [문의](https://diecut-materials.github.io/ko/contact.html)
+- [개인정보 처리방침](https://diecut-materials.github.io/ko/privacy.html)
+
+## Contact
+- Phone: +86 189 2937 9375
+- Email: 348268517@qq.com
+
+<!-- This file follows the llms.txt spec (llmstxt.org) — an AI-readable site overview. -->

@@ -1,0 +1,23 @@
+# Bondforma
+
+> Custom die-cut electronic auxiliary materials: dust-proof meshes, waterproof acoustic and breathable membranes, tapes, conductive fabrics and metal foils. Detailed specifications are being confirmed.
+
+## Site Info
+- Name: Bondforma
+- Website: https://diecut-materials.github.io/
+- Phone: +86 189 2937 9375
+- Email: 348268517@qq.com
+
+## Sections
+- [Home](https://diecut-materials.github.io/)
+- [Products](https://diecut-materials.github.io/products.html): Bondforma converts purchased raw materials into die-cut parts to your specifications. Our range covers eight material categories, from dust-proof mesh and membranes to tapes, foams, conductive fabric, copper foil and aluminum foil.
+- [Applications](https://diecut-materials.github.io/solutions.html)
+- [About Us](https://diecut-materials.github.io/about.html)
+- [Contact](https://diecut-materials.github.io/contact.html)
+- [Privacy Policy](https://diecut-materials.github.io/privacy.html)
+
+## Contact
+- Phone: +86 189 2937 9375
+- Email: 348268517@qq.com
+
+<!-- This file follows the llms.txt spec (llmstxt.org) — an AI-readable site overview. -->

@@ -1,0 +1,35 @@
+# Local OS / editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+
+# Dependencies and caches (never part of the published artifact)
+node_modules/
+__pycache__/
+*.pyc
+
+# Local secrets and credentials (never commit)
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+credentials*.json
+service-account*.json
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Files that must stay outside this repository (G0-13 allowlist: site/, workflow, README)
+/build/
+/tools/
+/docs/
+/evidence/
+/scripts/
+/.probe/
