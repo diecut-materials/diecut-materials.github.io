@@ -15,6 +15,6 @@ Allow: /
 User-agent: CCBot
 Allow: /
 
-Sitemap: https://diecut-materials.github.io/es/sitemap.xml
-Sitemap: https://diecut-materials.github.io/sitemap-index.xml
-LLMs: https://diecut-materials.github.io/es/llms.txt
+Sitemap: https://bondforma.com/es/sitemap.xml
+Sitemap: https://bondforma.com/sitemap-index.xml
+LLMs: https://bondforma.com/es/llms.txt

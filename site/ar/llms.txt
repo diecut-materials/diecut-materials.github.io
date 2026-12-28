@@ -4,17 +4,17 @@
 
 ## Site Info
 - Name: Bondforma
-- Website: https://diecut-materials.github.io/ar/
+- Website: https://bondforma.com/ar/
 - Phone: +86 189 2937 9375
 - Email: 348268517@qq.com
 
 ## Sections
-- [الرئيسية](https://diecut-materials.github.io/ar/)
-- [المنتجات](https://diecut-materials.github.io/ar/products.html): تحوّل Bondforma المواد الخام المشتراة إلى أجزاء مقطوعة بالقالب حسب مواصفاتك. تشمل تشكيلتنا ثماني فئات من المواد، من الشبكات المقاومة للغبار والأغشية إلى الشرائط والإسفنج والقماش الموصل ورقائق النحاس والألومنيوم.
-- [التطبيقات](https://diecut-materials.github.io/ar/solutions.html)
-- [من نحن](https://diecut-materials.github.io/ar/about.html)
-- [اتصل بنا](https://diecut-materials.github.io/ar/contact.html)
-- [سياسة الخصوصية](https://diecut-materials.github.io/ar/privacy.html)
+- [الرئيسية](https://bondforma.com/ar/)
+- [المنتجات](https://bondforma.com/ar/products.html): تحوّل Bondforma المواد الخام المشتراة إلى أجزاء مقطوعة بالقالب حسب مواصفاتك. تشمل تشكيلتنا ثماني فئات من المواد، من الشبكات المقاومة للغبار والأغشية إلى الشرائط والإسفنج والقماش الموصل ورقائق النحاس والألومنيوم.
+- [التطبيقات](https://bondforma.com/ar/solutions.html)
+- [من نحن](https://bondforma.com/ar/about.html)
+- [اتصل بنا](https://bondforma.com/ar/contact.html)
+- [سياسة الخصوصية](https://bondforma.com/ar/privacy.html)
 
 ## Contact
 - Phone: +86 189 2937 9375
