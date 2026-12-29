@@ -10,7 +10,8 @@
 
 ## Sections
 - [Home](https://bondforma.com/)
-- [Products](https://bondforma.com/products.html): Bondforma converts purchased raw materials into die-cut parts to your specifications. Our range covers eight material categories, from dust-proof mesh and membranes to tapes, foams, conductive fabric, copper foil and aluminum foil.
+- [Products](https://bondforma.com/products.html): Bondforma converts purchased raw materials into die-cut parts to your specifications. Our range covers nine material categories, from dust-proof mesh and membranes to tapes, foams, conductive fabric, copper foil and aluminum foil.
+- [PET magnetic attraction plate](https://bondforma.com/products/pet-magnetic-plate.html): die-cut PET magnetic attraction plates, 0.4 mm PET laminated to a 0.9 mm total thickness, ±0.08 mm.
 - [Applications](https://bondforma.com/solutions.html)
 - [About Us](https://bondforma.com/about.html)
 - [Contact](https://bondforma.com/contact.html)
