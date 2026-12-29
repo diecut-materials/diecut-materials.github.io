@@ -31,11 +31,23 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://bondforma.com/#organization","name":"Bondforma","url":"https://bondforma.com/","logo":{"@type":"ImageObject","url":"https://bondforma.com/assets/og-bondforma.png"},"description":"Die-cutting manufacturer with its own factory. We purchase raw materials (dust-proof mesh, waterproof acoustic and breathable membranes, tapes, foam, conductive fabric, copper foil, aluminum foil) and convert them into custom die-cut parts to customer drawings and specifications.","email":"348268517@qq.com","telephone":"+86-189-2937-9375","address":{"@type":"PostalAddress","addressCountry":"CN","addressRegion":"Guangxi","addressLocality":"Hepu"},"contactPoint":[{"@type":"ContactPoint","contactType":"sales","telephone":"+86-189-2937-9375","email":"348268517@qq.com","availableLanguage":["en","es","de","fr","ja","ko","pt","ar"]}]},{"@type":"WebSite","@id":"https://bondforma.com/#website","url":"https://bondforma.com/","name":"Bondforma","inLanguage":"ar","publisher":{"@id":"https://bondforma.com/#organization"}},{"@type":"WebPage","@id":"https://bondforma.com/ar/#webpage","url":"https://bondforma.com/ar/","name":"Bondforma | أجزاء مقطوعة بالقالب حسب الطلب","inLanguage":"ar","isPartOf":{"@id":"https://bondforma.com/#website"},"description":"أجزاء مقطوعة بالقالب من شبكة مقاومة للغبار، وأغشية صوتية وأغشية تنفسية مقاومة للماء، وشرائط لاصقة، وقماش موصل، ورقائق نحاس وألومنيوم. أرسل متطلباتك لعرض سعر.","about":{"@id":"https://bondforma.com/#organization"}}]}</script>
 <!--/jsonld-injected-->
 <style>
-.bf-epte-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:26px}
-@media(max-width:900px){.bf-epte-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-.bf-epte-card{background:#fff;border:1px solid #e5e8ee;border-radius:14px;padding:18px 16px}
-.bf-epte-card h3{font-size:15px;line-height:1.4;margin:0 0 8px;font-weight:600}
-.bf-epte-card p{font-size:13.5px;line-height:1.65;color:#5b6472;margin:0}
+.bf-epte-specs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 28px;margin:22px 0 0;padding:0;list-style:none}
+@media(max-width:900px){.bf-epte-specs{grid-template-columns:1fr}}
+.bf-epte-specs li{font-size:13.5px;line-height:1.6;color:#3c4553;padding-left:14px;position:relative}
+.bf-epte-specs li:before{content:"";position:absolute;left:0;top:8px;width:5px;height:5px;border-radius:50%;background:#111}
+.bf-epte-specs strong{color:#111;font-weight:600}
+.bf-epte-cta{margin-top:26px}
+</style>
+<style>
+.bf-app-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:24px}
+@media(max-width:900px){.bf-app-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.bf-app-grid{grid-template-columns:1fr}}
+.bf-app-card{background:#fff;border:1px solid #e5e8ee;border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.bf-app-card img{width:100%;height:auto;display:block;aspect-ratio:4/3;object-fit:cover}
+.bf-app-body{padding:14px 15px 16px}
+.bf-app-body h3{font-size:14.5px;line-height:1.4;margin:0 0 6px;font-weight:600}
+.bf-app-body p{font-size:13px;line-height:1.62;color:#5b6472;margin:0 0 10px}
+.bf-app-link{font-size:12.5px;color:#111;text-decoration:none;border-bottom:1px solid #111}
 .bf-epte-specs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 28px;margin:22px 0 0;padding:0;list-style:none}
 @media(max-width:900px){.bf-epte-specs{grid-template-columns:1fr}}
 .bf-epte-specs li{font-size:13.5px;line-height:1.6;color:#3c4553;padding-left:14px;position:relative}
@@ -90,9 +102,10 @@
 <!--epte-home-->
 <section class="section epte-home" id="epteMaterialHome">
   <div class="container">
-    <div class="sec-head"><h2 class="sec-title">المادة الأساسية: غشاء تهوية مقاوم للماء من ePTFE</h2></div>
-    <p class="about-text">غشاء التهوية ePTFE هو غشاء مسامي دقيق من البولي تترافلوروإيثيلين الموسّع. يسمح بمرور الهواء وبخار الماء ويحجب الماء السائل والغبار والملوثات الأخرى، بسماكة نموذجية من 0.01 إلى 0.2 مم. نعالجه كفيلم مستقل أو مكبوساً على قماش غير منسوج PET أو بوليستر أو نايلون أو شبك PP، مع لاصق اختياري 3M 300LSE أو 9495LSE.</p>
-    <div class="bf-epte-grid"><div class="bf-epte-card"><h3>مقاوم للماء</h3><p>يحجب الماء السائل والغبار والملوثات مع بقاء فتحة التهوية مفتوحة.</p></div><div class="bf-epte-card"><h3>منفذ للهواء</h3><p>يمر الهواء وبخار الماء فيتعادل الضغط داخل الأجسام المغلقة.</p></div><div class="bf-epte-card"><h3>مقاوم للمواد الكيميائية</h3><p>يقاوم PTFE الموسّع معظم المواد الكيميائية ويبقى مستقراً في البيئات القاسية.</p></div><div class="bf-epte-card"><h3>خفيف</h3><p>كتلة لكل مساحة منخفضة جداً، مناسب للأجهزة القابلة للارتداء والمحمولة.</p></div></div>
+    <div class="sec-head"><h2 class="sec-title">مصنع أغشية تهوية ePTFE المقاومة للماء</h2></div>
+    <p class="about-text">Bondforma مصنع متخصص في القطع بالتثقيب ولدينا مصنعنا الخاص. نورّد غشاء التهوية المقاوم للماء من ePTFE وغشاء الصوت المقاوم للماء مقصوصاً حسب الرسم، من العينات إلى الإنتاج الكمي.</p>
+    <div class="content"><p>غشاء التهوية ePTFE هو غشاء مسامي دقيق من البولي تترافلوروإيثيلين الموسّع. يجمع مقاومة الماء ونفاذية الهواء ومقاومة المواد الكيميائية وخفة الوزن؛ والسماكة النموذجية من 0.01 إلى 0.2 مم، فيمر الهواء وبخار الماء ويُحجب الماء السائل والغبار والملوثات الأخرى. يُورَّد كفيلم مستقل أو مكبوساً على قماش غير منسوج PET أو بوليستر أو نايلون أو شبك PP، مع لاصق اختياري 3M 300LSE أو 9495LSE.</p></div>
+    <div class="bf-app-grid"><div class="bf-app-card"><img src="/assets/img/products/waterproof-acoustic-membrane-01.jpg" alt="غشاء تهوية للمايكروفون (MIC)" width="1200" height="900" loading="lazy"><div class="bf-app-body"><h3>غشاء تهوية للمايكروفون (MIC)</h3><p>يحمي فتحة المايكروفون من الماء والغبار دون كتم التقاط الصوت.</p><a class="bf-app-link" href="/ar/products/waterproof-acoustic-membrane.html">عرض التفاصيل</a></div></div><div class="bf-app-card"><img src="/assets/img/products/waterproof-acoustic-membrane-03.jpg" alt="غشاء صوتي للسماعة" width="1200" height="900" loading="lazy"><div class="bf-app-body"><h3>غشاء صوتي للسماعة</h3><p>غشاء صوتي مقاوم للماء لفتحات السماعة والسماعة الداخلية بفقد إدخال منخفض.</p><a class="bf-app-link" href="/ar/products/waterproof-acoustic-membrane.html">عرض التفاصيل</a></div></div><div class="bf-app-card"><img src="/assets/img/products/waterproof-mesh-parts-05.jpg" alt="فتحة موازنة الضغط" width="1200" height="900" loading="lazy"><div class="bf-app-body"><h3>فتحة موازنة الضغط</h3><p>توازن الضغط داخل الأجسام المغلقة عند تغير الحرارة والارتفاع.</p><a class="bf-app-link" href="/ar/products/waterproof-breathable-membrane.html">عرض التفاصيل</a></div></div><div class="bf-app-card"><img src="/assets/img/products/waterproof-mesh-parts-01.jpg" alt="شبك مقاوم للماء والغبار" width="1200" height="900" loading="lazy"><div class="bf-app-body"><h3>شبك مقاوم للماء والغبار</h3><p>شبك أبيض مقاوم للماء مكبوس على شريط لاصق أسود مزدوج الوجه، نفاذية 220–240 مم/ث.</p><a class="bf-app-link" href="/ar/products/waterproof-breathable-membrane.html">عرض التفاصيل</a></div></div><div class="bf-app-card"><img src="/assets/img/products/waterproof-mesh-parts-02.jpg" alt="غشاء تهوية للمستشعرات" width="1200" height="900" loading="lazy"><div class="bf-app-body"><h3>غشاء تهوية للمستشعرات</h3><p>يحافظ على تهوية المستشعرات ويحجب الماء السائل والغبار وضباب الزيت.</p><a class="bf-app-link" href="/ar/products/waterproof-breathable-membrane.html">عرض التفاصيل</a></div></div><div class="bf-app-card"><img src="/assets/img/products/double-sided-tape-tab-01.jpg" alt="قطع وتشكيل حسب الطلب" width="1200" height="900" loading="lazy"><div class="bf-app-body"><h3>قطع وتشكيل حسب الطلب</h3><p>أي شكل حسب الرسم، من عينة التجربة إلى رول الإنتاج.</p><a class="bf-app-link" href="/ar/products.html">عرض التفاصيل</a></div></div></div>
     <ul class="bf-epte-specs"><li><strong>السماكة</strong> — 0.01–0.2 مم، حسب الطلب</li><li><strong>الأشكال</strong> — فيلم مستقل أو مكبوس على قماش غير منسوج PET / بوليستر / نايلون / شبك PP</li><li><strong>اللاصق</strong> — 3M 300LSE أو 9495LSE</li><li><strong>المعالجة</strong> — قطع حسب الرسم، أي شكل</li></ul>
     <div class="bf-epte-cta"><a class="btn btn-primary" href="/ar/contact.html">اطلب عرض سعر</a></div>
   </div>
