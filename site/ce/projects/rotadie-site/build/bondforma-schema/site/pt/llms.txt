@@ -1,0 +1,23 @@
+# Bondforma
+
+> Materiais auxiliares eletrônicos cortados sob medida: malhas à prova de poeira, membranas acústicas e respiráveis impermeáveis, fitas, tecidos condutivos e folhas metálicas. As especificações detalhadas estão em confirmação.
+
+## Site Info
+- Name: Bondforma
+- Website: https://bondforma.com/pt/
+- Phone: +86 189 2937 9375
+- Email: 348268517@qq.com
+
+## Sections
+- [Início](https://bondforma.com/pt/)
+- [Produtos](https://bondforma.com/pt/products.html): A Bondforma transforma matérias-primas compradas em peças cortadas em matriz conforme suas especificações. Nossa linha abrange oito categorias de materiais, de tela antipoeira e membranas a fitas, espumas, tecido condutivo, folha de cobre e folha de alumínio.
+- [Aplicações](https://bondforma.com/pt/solutions.html)
+- [Sobre nós](https://bondforma.com/pt/about.html)
+- [Contato](https://bondforma.com/pt/contact.html)
+- [Política de privacidade](https://bondforma.com/pt/privacy.html)
+
+## Contact
+- Phone: +86 189 2937 9375
+- Email: 348268517@qq.com
+
+<!-- This file follows the llms.txt spec (llmstxt.org) — an AI-readable site overview. -->
